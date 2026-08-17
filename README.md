@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Vineet</h1>
 
 <p align="center">
-  Full Stack Engineer building scalable backend systems and delivering end-to-end products (Node.js + Angular/React)
+  Senior Full Stack Engineer building scalable backend systems and delivering end-to-end products (Node.js + Angular)
 </p>
 
 <p align="center">
@@ -26,8 +26,9 @@
 
 ## 🔹 Selected Work
 
-### Open Source / Public
+### Public Projects
 
+- **ingestion-audit-pipeline** → Local transaction ingestion pipeline with at-least-once Kafka delivery, idempotent writes (MinIO/DynamoDB conditional writes), and a per-IP Redis rate limiter
 - **gh-orchestrator** → Automation system for managing self-hosted GitHub runners  
 - **access-matrix** → Reusable RBAC/PBAC authorization library for Node.js  
 
